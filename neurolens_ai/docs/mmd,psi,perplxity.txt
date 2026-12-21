@@ -1,0 +1,708 @@
+MMD (Maximum Mean Discrepancy) — Complete Beginner Notes
+1. MMD kya hai?
+
+MMD = Maximum Mean Discrepancy
+
+MMD ka use do datasets/distributions ke beech difference measure karne ke liye hota hai.
+
+Simple language mein:
+
+MMD batata hai ki Dataset P aur Dataset Q ki distributions ek doosre se kitni different hain.
+
+For example:
+
+Dataset P                         Dataset Q
+
+● ● ● ●                           ● ● ●
+ ● ● ●                            ● ● ● ●
+  ● ●                              ● ●
+
+Agar dono datasets ka distribution similar hai:
+
+$$ MMD \approx 0 $$
+
+Agar distributions different hain:
+
+$$ MMD > 0 $$
+2. MMD query par hota hai ya dataset par?
+
+Generally MMD ek single query par calculate nahi hota.
+
+MMD ko do sets/distributions chahiye:
+
+$$ P=\{x_1,x_2,x_3,...\} $$
+
+aur
+
+$$ Q=\{y_1,y_2,y_3,...\} $$
+
+For example:
+
+Original embeddings       Retrieved embeddings
+
+P                          Q
+↓                          ↓
+x₁                         y₁
+x₂                         y₂
+x₃                         y₃
+x₄                         y₄
+...                        ...
+
+Phir MMD compare karta hai:
+
+$$ P \quad vs \quad Q $$
+Important
+
+Ek query:
+
+"My account has a connection error"
+
+ka ek embedding hai.
+
+Us single embedding ke saath normally MMD calculate karna meaningful nahi hota, kyunki MMD distribution-vs-distribution comparison hai.
+
+3. Embedding ka role
+
+Text ko embedding model vector mein convert karta hai.
+
+For example:
+
+"My account has a connection error"
+              ↓
+       Embedding Model
+              ↓
+[0.12, -0.08, 0.31, ..., 0.05]
+
+Agar all-MiniLM-L6-v2 use ho raha hai, to embedding commonly:
+
+$$ 384\text{-dimensional} $$
+
+hoti hai.
+
+Matlab ek text:
+
+$$ x=[x_1,x_2,x_3,...,x_{384}] $$
+
+ban jata hai.
+
+Important:
+
+Embedding banate time RBF ka γ use nahi hota.
+
+Flow:
+
+Text
+ ↓
+Embedding Model
+ ↓
+384-D Vector
+ ↓
+RBF Kernel
+ ↓
+MMD
+4. MMD ka basic formula
+
+MMD ko theoretically is tarah likhte hain:
+
+$$ \boxed{ MMD(P,Q)=\|\mu_P-\mu_Q\|_H } $$
+
+Yahan:
+
+\(P\) = first distribution/dataset
+\(Q\) = second distribution/dataset
+\(\mu_P\) = P ka mean embedding
+\(\mu_Q\) = Q ka mean embedding
+\(H\) = RKHS / Hilbert space
+\(\|\cdot\|_H\) = us space mein distance/norm
+
+Simple meaning:
+
+$$ \boxed{ MMD = P\text{ aur }Q\text{ ke beech distance} } $$
+5. MMD² kya hai?
+
+Humne ye important distinction dekha:
+
+MMD:
+$$ \boxed{ MMD(P,Q)=\|\mu_P-\mu_Q\|_H } $$
+MMD squared:
+$$ \boxed{ MMD^2(P,Q)=\|\mu_P-\mu_Q\|_H^2 } $$
+
+Yani:
+
+$$ MMD^2=(MMD)^2 $$
+6. MMD² mein square kyun hai?
+
+Suppose:
+
+$$ \mu_P=5 $$
+
+aur
+
+$$ \mu_Q=2 $$
+
+Difference:
+
+$$ 5-2=3 $$
+
+Norm:
+
+$$ \|\mu_P-\mu_Q\|=3 $$
+
+Therefore:
+
+$$ MMD=3 $$
+
+Ab MMD²:
+
+$$ MMD^2=3^2=9 $$
+
+So:
+
+$$ \boxed{MMD=3} $$ $$ \boxed{MMD^2=9} $$
+Simple memory trick:
+MMD     → distance
+MMD²    → distance × distance
+7. Norm || || kya hota hai?
+
+Tumne specifically poocha tha:
+
+$$ \|\mu_P-\mu_Q\|_H $$
+
+mein || || ka kya matlab hai.
+
+|| || ko norm kehte hain.
+
+Simple language mein:
+
+Norm = vector ki length/distance
+
+Example:
+
+$$ x=(3,4) $$
+
+Norm:
+
+$$ \|x\| = \sqrt{3^2+4^2} $$ $$ =\sqrt{9+16} $$ $$ =\sqrt{25} $$ $$ =5 $$
+
+So:
+
+$$ \boxed{\|(3,4)\|=5} $$
+8. Norm negative hota hai kya?
+
+Nahi.
+
+Norm length/distance represent karta hai, isliye:
+
+$$ \boxed{\|x\|\geq0} $$
+
+Norm ka answer:
+
+positive ho sakta hai
+zero ho sakta hai
+negative nahi hota
+
+Example:
+
+$$ x=(-3,4) $$
+
+Norm:
+
+$$ \|x\| = \sqrt{(-3)^2+4^2} $$ $$ =\sqrt{9+16} $$ $$ =5 $$
+
+Vector ke andar -3 negative hai, lekin norm:
+
+$$ 5 $$
+
+hai.
+
+9. Modulus / Absolute Value kya hai?
+
+Single number ke liye:
+
+$$ |3| $$
+
+ko modulus of 3 ya absolute value of 3 bol sakte hain.
+
+$$ |3|=3 $$
+
+Aur:
+
+$$ |-3|=3 $$
+
+Simple meaning:
+
+Number ki zero se distance.
+
+<---------|--------->
+         0
+       -3     +3
+        ↑      ↑
+      distance = 3
+
+Isliye:
+
+$$ |-3|=3 $$
+10. Modulus aur Norm mein difference
+
+Dono similar lagte hain, lekin same concept nahi hain.
+
+Modulus / Absolute Value
+
+Usually single number:
+
+$$ |-3|=3 $$
+Norm
+
+Usually vector ki length:
+
+$$ \|(3,4)\|=5 $$
+Important:
+
+Single number ke case mein:
+
+$$ \|3\|=|3|=3 $$
+
+Lekin vector:
+
+$$ x=(3,4) $$
+
+ke liye:
+
+$$ \|x\|=5 $$
+11. RBF kya hai?
+
+RBF ka full form:
+
+$$ \boxed{\text{Radial Basis Function}} $$
+
+MMD mein commonly RBF Kernel use kiya ja sakta hai.
+
+Formula:
+
+$$ \boxed{ k(x,y)=e^{-\gamma\|x-y\|^2} } $$
+
+RBF ka simple purpose:
+
+Distance ko similarity mein convert karna.
+
+12. RBF formula ke symbols
+
+Formula:
+
+$$ k(x,y)=e^{-\gamma\|x-y\|^2} $$
+\(k(x,y)\)
+
+x aur y ki kernel similarity.
+
+\(x,y\)
+
+Do data points/vectors.
+
+\(x-y\)
+
+Dono vectors ka difference.
+
+\(\|x-y\|\)
+
+x aur y ke beech distance.
+
+\(\|x-y\|^2\)
+
+Distance ka square.
+
+\(\gamma\)
+
+Gamma — RBF ka parameter.
+
+\(e\)
+
+Euler's number:
+
+$$ \boxed{e\approx2.71828} $$
+13. RBF ka basic intuition
+
+RBF mein:
+
+Points close
+     ↓
+Distance small
+     ↓
+Similarity high
+
+Aur:
+
+Points far
+     ↓
+Distance large
+     ↓
+Similarity low
+
+Isliye:
+
+$$ \boxed{\text{Close} \rightarrow \text{High similarity}} $$ $$ \boxed{\text{Far} \rightarrow \text{Low similarity}} $$
+14. RBF numerical example
+
+Maan lo:
+
+$$ x=2 $$ $$ y=2 $$
+
+Distance:
+
+$$ |2-2|=0 $$
+
+RBF:
+
+$$ k(x,y)=e^{-\gamma(0)^2} $$ $$ =e^0 $$ $$ =1 $$
+
+So:
+
+$$ \boxed{k(x,y)=1} $$
+
+Yani maximum similarity.
+
+Ab:
+
+$$ x=2 $$ $$ y=5 $$
+
+Distance:
+
+$$ |2-5|=3 $$
+
+Distance squared:
+
+$$ 3^2=9 $$
+
+Agar:
+
+$$ \gamma=0.1 $$
+
+to:
+
+$$ k(x,y)=e^{-0.1(9)} $$ $$ =e^{-0.9} $$
+
+approximately:
+
+$$ k(x,y)\approx0.41 $$
+
+Distance badhi → similarity kam hui.
+
+15. Gamma γ kya hai?
+
+RBF formula:
+
+$$ k(x,y)=e^{-\gamma\|x-y\|^2} $$
+
+mein:
+
+$$ \boxed{\gamma=\text{Gamma}} $$
+
+Gamma ek parameter hai.
+
+Ye Euler number nahi hai.
+
+Euler number:
+$$ e=2.71828... $$
+Gamma:
+$$ \gamma=0.001,\;0.01,\;0.1,\;1,\;10,\;100,... $$
+
+Gamma ki ek fixed universal value nahi hoti.
+
+16. Kya Gamma 10 se badi ho sakti hai?
+
+Haan.
+
+For example:
+
+$$ \gamma=10 $$
+
+ya:
+
+$$ \gamma=100 $$
+
+ya:
+
+$$ \gamma=1000 $$
+
+possible hain.
+
+Lekin iska matlab ye nahi ki badi gamma automatically better hai.
+
+17. Gamma badhne par kya hota hai?
+
+RBF:
+
+$$ k(x,y)=e^{-\gamma\|x-y\|^2} $$
+
+Gamma badhao:
+
+$$ \gamma\uparrow $$
+
+to distance ka effect strong hota hai.
+
+Similarity zyada quickly decrease hoti hai.
+
+Small gamma
+$$ \gamma=0.1 $$
+
+Similarity relatively slowly decrease karegi.
+
+Large gamma
+$$ \gamma=10 $$
+
+Similarity rapidly decrease karegi.
+
+Simple visualization:
+
+Gamma small
+     ↓
+Distance ka effect relatively mild
+     ↓
+Similarity slowly decreases
+
+
+Gamma large
+     ↓
+Distance ka effect strong
+     ↓
+Similarity quickly decreases
+18. Kya γ = 0.1 hum apni marzi se le sakte hain?
+Example/teaching ke liye:
+
+Haan.
+
+Hum formula samjhane ke liye simply:
+
+$$ \gamma=0.1 $$
+
+le sakte hain.
+
+Real project mein:
+
+Usually different values test/tune ki ja sakti hain:
+
+$$ 0.001,\;0.01,\;0.1,\;1,\;10 $$
+
+Phir task ke according suitable value select ki jaati hai.
+
+Is process ko:
+
+$$ \boxed{\text{Hyperparameter tuning}} $$
+
+kehte hain.
+
+19. Gamma tuning kab hoti hai?
+
+Ye tumhare liye especially important hai.
+
+Embedding banate waqt:
+Text
+ ↓
+Embedding Model
+ ↓
+384-D embedding
+
+Gamma ki zarurat nahi hai.
+
+RBF/MMD stage:
+384-D embeddings
+       ↓
+Distance
+       ↓
+RBF Kernel
+       ↓
+Gamma γ
+       ↓
+MMD
+
+Yahan Gamma use hota hai.
+
+So:
+
+$$ \boxed{ \text{Embedding} \neq \text{Gamma} } $$
+
+Gamma embedding vector banane ka parameter nahi hai.
+
+20. 20 rows ke dataset mein Gamma kaise hota hai?
+
+Maan lo:
+
+$$ P=\{x_1,x_2,...,x_{20}\} $$
+
+Yani P mein 20 rows hain.
+
+20 rows ka matlab 20 gamma values nahi hai.
+
+Agar tum choose karti ho:
+
+$$ \gamma=0.1 $$
+
+to poore RBF calculation mein same gamma use ho sakta hai:
+
+$$ k(x_1,x_2) $$ $$ k(x_1,x_3) $$ $$ k(x_5,x_{10}) $$
+
+etc.
+
+Sab mein:
+
+$$ \gamma=0.1 $$
+
+use hoga.
+
+21. Gamma ki value automatically 20 rows se nahi aati
+
+Ye bahut important hai:
+
+$$ 20\text{ rows}\not\Rightarrow\gamma=20 $$
+
+Aur:
+
+$$ 20\text{ rows}\not\Rightarrow\gamma=0.1 $$
+
+Gamma dataset ke distance/scale aur chosen tuning method ke according select kiya ja sakta hai.
+
+Ek common heuristic:
+
+$$ \gamma=\frac{1}{2\sigma^2} $$
+
+Lekin exact gamma selection kernel convention/library aur task par depend kar sakta hai.
+
+22. MMD mein RBF ka role
+
+Ab dono concepts connect karo.
+
+MMD ko calculate karne ke liye hum kernel use kar sakte hain.
+
+RBF:
+
+$$ k(x,y)=e^{-\gamma\|x-y\|^2} $$
+
+Ye har pair ke points ki similarity calculate karta hai.
+
+Then MMD P aur Q ki overall distributions ko compare karta hai.
+
+Conceptually:
+
+Dataset P                         Dataset Q
+   ↓                                  ↓
+Embeddings                        Embeddings
+   ↓                                  ↓
+   └──────────────┬───────────────────┘
+                  ↓
+             RBF Kernel
+                  ↓
+       Pairwise similarities
+                  ↓
+                MMD
+                  ↓
+      Distribution difference
+23. MMD ka kernel-based formula
+
+MMD² ko kernel expectations ke through likh sakte hain:
+
+$$ \boxed{ MMD_k^2(P,Q) = E[k(x,x')] + E[k(y,y')] - 2E[k(x,y)] } $$
+
+Yahan:
+
+\(x,x'\) → P se samples
+\(y,y'\) → Q se samples
+\(k\) → kernel, e.g. RBF
+\(E\) → expectation/average
+\(MMD_k^2\) → kernel \(k\) ke according squared MMD
+24. Simple interpretation of the MMD formula
+
+Formula:
+
+$$ MMD^2 = E[k(x,x')] + E[k(y,y')] - 2E[k(x,y)] $$
+
+Teen parts hain:
+
+Part 1
+$$ E[k(x,x')] $$
+
+P ke points aapas mein kitne similar hain.
+
+Part 2
+$$ E[k(y,y')] $$
+
+Q ke points aapas mein kitne similar hain.
+
+Part 3
+$$ E[k(x,y)] $$
+
+P aur Q ke points ek doosre se kitne similar hain.
+
+MMD in similarities ko combine karke distributions ka difference measure karta hai.
+
+25. Overall picture
+
+Tumhare concepts ko ek hi flow mein dekho:
+
+                 TEXT DATA
+                    ↓
+              Embedding Model
+                    ↓
+            384-Dimensional
+                Vectors
+                    ↓
+          ┌─────────┴─────────┐
+          ↓                   ↓
+      Dataset P           Dataset Q
+          ↓                   ↓
+          └─────────┬─────────┘
+                    ↓
+              Distance
+                    ↓
+             ||x - y||²
+                    ↓
+              RBF Kernel
+                    ↓
+       k(x,y)=e^(-γ||x-y||²)
+                    ↓
+          Pairwise Similarity
+                    ↓
+                  MMD²
+                    ↓
+      Distribution Difference
+26. Sab symbols ek jagah
+MMD:
+$$ MMD(P,Q)=\|\mu_P-\mu_Q\|_H $$
+MMD²:
+$$ MMD^2(P,Q)=\|\mu_P-\mu_Q\|_H^2 $$
+RBF:
+$$ k(x,y)=e^{-\gamma\|x-y\|^2} $$
+Symbols:
+Symbol	Meaning
+\(P\)	First dataset/distribution
+\(Q\)	Second dataset/distribution
+\(\mu_P\)	P ka mean embedding
+\(\mu_Q\)	Q ka mean embedding
+\(H\)	RKHS/Hilbert space
+\(\|\cdot\|\)	Norm / length / distance
+(	x
+\(k(x,y)\)	Kernel similarity
+\(x,y\)	Data points/vectors
+\(e\)	Euler number ≈ 2.71828
+\(\gamma\)	RBF parameter
+\(E\)	Expectation / average
+27. Sabse important 7 points
+
+Agar exam/presentation mein explain karna ho, to ye 7 lines yaad rakho:
+
+MMD = Maximum Mean Discrepancy.
+MMD do distributions/datasets compare karta hai.
+Embeddings ko directly compare karke distribution difference measure kiya ja sakta hai.
+Norm || || vector ki length/distance batata hai aur negative nahi hota.
+| | single number ka modulus/absolute value hota hai.
+
+RBF = Radial Basis Function, aur:
+
+$$ k(x,y)=e^{-\gamma\|x-y\|^2} $$
+γ embedding banate waqt nahi, RBF kernel/MMD stage par use hota hai, aur real projects mein ise tune/select kiya ja sakta hai.
+One-line memory trick 🧠
+$$ \boxed{ \text{Embedding} \rightarrow \text{Distance} \rightarrow \text{RBF + }\gamma \rightarrow \text{Similarity} \rightarrow \text{MMD} } $$
+
+Aur:
+
+$$ \boxed{MMD=\text{distance}} $$ $$ \boxed{MMD^2=\text{distance}^2} $$ $$ \boxed{\|x\|=\text{norm}} $$ $$ \boxed{|x|=\text{modulus}} $$ $$ \boxed{e=2.71828\ldots} $$
+γ=RBF ka tunable parameter
+	​

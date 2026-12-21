@@ -1,0 +1,201 @@
+query,category,value
+What are your support hours?,general_inquiry,1.007
+What features does the workspace plan include?,product_info,1.419
+What features does the API plan include?,product_info,1.259
+Do you have a mobile app for API?,general_inquiry,1.54
+Where can I find your documentation?,general_inquiry,1.013
+Where can I find your documentation?,general_inquiry,0.764
+Is Enterprise compatible with our existing setup?,product_info,1.351
+How do I add a new user to my account?,account_management,1.899
+How do I reset my password?,account_management,2.093
+Where can I find your documentation?,general_inquiry,1.158
+How do I reset my password?,account_management,1.968
+Why was I charged twice for workspace this month?,billing,1.451
+Is Starter compatible with our existing setup?,product_info,1.012
+What features does the Starter plan include?,product_info,1.4
+How do I contact the Starter team?,general_inquiry,0.692
+I need a refund for my mobile app subscription.,billing,2.675
+How do I reset my password?,account_management,2.115
+What are your support hours?,general_inquiry,0.349
+My invoice for API looks incorrect.,billing,2.375
+How do I update my payment method for Starter?,billing,2.267
+Can you tell me more about the dashboard product?,product_info,1.192
+Where can I find your documentation?,general_inquiry,0.577
+"I can't get billing portal to sync, what's wrong?",tech_support,3.505
+Can you tell me more about the workspace product?,product_info,1.267
+Do you have a mobile app for workspace?,general_inquiry,0.63
+What features does the Enterprise plan include?,product_info,0.945
+Where can I find your documentation?,general_inquiry,1.327
+Where can I find your documentation?,general_inquiry,1.276
+What are your support hours?,general_inquiry,1.259
+Is Starter compatible with our existing setup?,product_info,0.801
+What are your support hours?,general_inquiry,0.806
+Is API compatible with our existing setup?,product_info,1.214
+What features does the Enterprise plan include?,product_info,1.117
+"I can't get Starter to sync, what's wrong?",tech_support,2.669
+How do I contact the dashboard team?,general_inquiry,0.462
+"I can't get dashboard to sync, what's wrong?",tech_support,3.305
+Is billing portal compatible with our existing setup?,product_info,1.554
+What features does the mobile app plan include?,product_info,0.941
+Can you tell me more about the API product?,product_info,1.827
+What features does the Pro plan include?,product_info,1.228
+Why was I charged twice for API this month?,billing,2.518
+Do you have a mobile app for API?,general_inquiry,1.454
+I need to update my account's API settings.,account_management,2.287
+What's the difference between billing portal and the standard plan?,product_info,1.528
+Why was I charged twice for Enterprise this month?,billing,3.199
+How do I reset my password?,account_management,2.04
+What's the difference between Starter and the standard plan?,product_info,0.915
+What features does the billing portal plan include?,product_info,1.352
+How do I reset my password?,account_management,1.512
+What features does the API plan include?,product_info,0.792
+What's the difference between billing portal and the standard plan?,product_info,1.291
+What's the difference between Pro and the standard plan?,product_info,1.595
+billing portal crashed when I tried to export my data.,tech_support,3.264
+I need to update my account's Starter settings.,account_management,2.403
+Can you tell me more about the Pro product?,product_info,0.761
+How do I reset my password?,account_management,1.561
+How do I contact the Pro team?,general_inquiry,1.159
+What features does the API plan include?,product_info,1.16
+How do I contact the Pro team?,general_inquiry,0.695
+Where can I find your documentation?,general_inquiry,0.716
+Is API compatible with our existing setup?,product_info,1.179
+Do you have a mobile app for mobile app?,general_inquiry,1.211
+Why was I charged twice for Pro this month?,billing,1.21
+The API integration keeps failing with an error.,tech_support,3.773
+How do I contact the mobile app team?,general_inquiry,1.603
+Can you tell me more about the billing portal product?,product_info,0.64
+How do I add a new user to my account?,account_management,1.549
+Why was I charged twice for Starter this month?,billing,2.158
+What features does the Starter plan include?,product_info,1.124
+Can I change the email on my dashboard account?,account_management,2.34
+Where can I find your documentation?,general_inquiry,1.351
+What features does the mobile app plan include?,product_info,1.43
+How do I add a new user to my account?,account_management,1.772
+What are your support hours?,general_inquiry,0.494
+Can you tell me more about the Pro product?,product_info,1.468
+Can you tell me more about the Pro product?,product_info,0.744
+What features does the mobile app plan include?,product_info,1.275
+What's the difference between Starter and the standard plan?,product_info,1.494
+I need a refund for my Starter subscription.,billing,3.322
+Why was I charged twice for Starter this month?,billing,2.491
+How do I add a new user to my account?,account_management,2.058
+How do I add a new user to my account?,account_management,1.044
+How do I reset my password?,account_management,2.349
+What's the difference between mobile app and the standard plan?,product_info,0.631
+Can you tell me more about the API product?,product_info,1.459
+What features does the dashboard plan include?,product_info,1.239
+What's the difference between mobile app and the standard plan?,product_info,1.384
+"I can't get dashboard to sync, what's wrong?",tech_support,3.326
+What's the difference between mobile app and the standard plan?,product_info,1.153
+What are your support hours?,general_inquiry,0.656
+I need a refund for my dashboard subscription.,billing,3.012
+How do I contact the mobile app team?,general_inquiry,1.118
+Where can I find your documentation?,general_inquiry,0.893
+My invoice for workspace looks incorrect.,billing,2.423
+Is Starter compatible with our existing setup?,product_info,1.411
+Can you tell me more about the dashboard product?,product_info,1.752
+What are your support hours?,general_inquiry,0.903
+Where can I find your documentation?,general_inquiry,1.413
+How do I contact the billing portal team?,general_inquiry,1.275
+How do I reset my password?,account_management,0.824
+Where can I find your documentation?,general_inquiry,1.278
+How do I contact the API team?,general_inquiry,0.394
+What features does the API plan include?,product_info,1.747
+I need to update my account's workspace settings.,account_management,1.745
+I need a refund for my workspace subscription.,billing,2.301
+What are your support hours?,general_inquiry,1.011
+Can I change the email on my Starter account?,account_management,2.006
+How do I contact the Enterprise team?,general_inquiry,0.418
+Do you have a mobile app for mobile app?,general_inquiry,1.802
+Do you have a mobile app for billing portal?,general_inquiry,0.74
+How do I update my payment method for billing portal?,billing,2.583
+Do you have a mobile app for API?,general_inquiry,1.301
+What features does the dashboard plan include?,product_info,1.235
+Why was I charged twice for Starter this month?,billing,2.96
+What's the difference between Starter and the standard plan?,product_info,1.161
+Do you have a mobile app for workspace?,general_inquiry,0.86
+What's the difference between workspace and the standard plan?,product_info,1.638
+Do you have a mobile app for billing portal?,general_inquiry,0.702
+Is dashboard compatible with our existing setup?,product_info,1.217
+Getting a 500 error when using the API API.,tech_support,2.616
+Where can I find your documentation?,general_inquiry,0.605
+Do you have a mobile app for Starter?,general_inquiry,1.036
+Can I change the email on my Pro account?,account_management,2.247
+What are your support hours?,general_inquiry,0.704
+What's the difference between Starter and the standard plan?,product_info,1.571
+Is mobile app compatible with our existing setup?,product_info,1.321
+I need to update my account's dashboard settings.,account_management,1.81
+What features does the billing portal plan include?,product_info,0.445
+What features does the mobile app plan include?,product_info,1.224
+The Pro integration keeps failing with an error.,tech_support,3.549
+I need a refund for my Pro subscription.,billing,2.386
+What are your support hours?,general_inquiry,0.796
+Where can I find your documentation?,general_inquiry,1.27
+How do I reset my password?,account_management,2.276
+The Pro integration keeps failing with an error.,tech_support,3.872
+How do I update my payment method for workspace?,billing,2.374
+I need a refund for my Enterprise subscription.,billing,1.969
+Is Enterprise compatible with our existing setup?,product_info,0.788
+How do I reset my password?,account_management,1.224
+Is Pro compatible with our existing setup?,product_info,1.08
+I need to update my account's Enterprise settings.,account_management,1.453
+How do I update my payment method for Starter?,billing,2.754
+Where can I find your documentation?,general_inquiry,0.27
+Where can I find your documentation?,general_inquiry,1.164
+How do I reset my password?,account_management,2.02
+Do you have a mobile app for mobile app?,general_inquiry,0.798
+Is Starter compatible with our existing setup?,product_info,0.827
+Is dashboard compatible with our existing setup?,product_info,1.229
+How do I contact the Enterprise team?,general_inquiry,1.022
+How do I contact the billing portal team?,general_inquiry,1.408
+Do you have a mobile app for billing portal?,general_inquiry,1.047
+Can you tell me more about the dashboard product?,product_info,1.03
+Where can I find your documentation?,general_inquiry,0.653
+mobile app crashed when I tried to export my data.,tech_support,3.279
+How do I add a new user to my account?,account_management,1.798
+What features does the Starter plan include?,product_info,1.403
+What's the difference between dashboard and the standard plan?,product_info,1.026
+Where can I find your documentation?,general_inquiry,0.1
+How do I add a new user to my account?,account_management,1.582
+Can I change the email on my dashboard account?,account_management,2.06
+What features does the dashboard plan include?,product_info,1.133
+How do I update my payment method for Enterprise?,billing,2.403
+My invoice for billing portal looks incorrect.,billing,2.238
+billing portal crashed when I tried to export my data.,tech_support,3.449
+What features does the workspace plan include?,product_info,0.676
+How do I contact the Starter team?,general_inquiry,1.027
+How do I add a new user to my account?,account_management,2.001
+Can I change the email on my workspace account?,account_management,1.792
+Do you have a mobile app for dashboard?,general_inquiry,1.775
+What features does the Enterprise plan include?,product_info,0.265
+I need a refund for my API subscription.,billing,2.585
+What features does the Starter plan include?,product_info,1.364
+What's the difference between billing portal and the standard plan?,product_info,1.126
+I need to update my account's Enterprise settings.,account_management,2.081
+Where can I find your documentation?,general_inquiry,0.553
+Where can I find your documentation?,general_inquiry,1.227
+Can you tell me more about the dashboard product?,product_info,0.583
+How do I update my payment method for Enterprise?,billing,2.181
+Where can I find your documentation?,general_inquiry,1.441
+What are your support hours?,general_inquiry,0.834
+My invoice for dashboard looks incorrect.,billing,2.885
+What are your support hours?,general_inquiry,1.047
+How do I contact the billing portal team?,general_inquiry,0.571
+What's the difference between billing portal and the standard plan?,product_info,1.149
+Getting a 500 error when using the mobile app API.,tech_support,3.105
+Can you tell me more about the mobile app product?,product_info,1.392
+Do you have a mobile app for dashboard?,general_inquiry,0.789
+How do I reset my password?,account_management,1.455
+Is mobile app compatible with our existing setup?,product_info,1.714
+Why was I charged twice for billing portal this month?,billing,3.058
+How do I contact the mobile app team?,general_inquiry,0.663
+What are your support hours?,general_inquiry,0.673
+Can you tell me more about the dashboard product?,product_info,0.627
+Can you tell me more about the Starter product?,product_info,1.435
+What features does the workspace plan include?,product_info,2.239
+How do I update my payment method for Enterprise?,billing,3.289
+How do I contact the billing portal team?,general_inquiry,1.303
+I need to update my account's billing portal settings.,account_management,1.664
+"I can't get billing portal to sync, what's wrong?",tech_support,3.027
+I need a refund for my Enterprise subscription.,billing,2.475

@@ -1,0 +1,14 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+sentence-transformers>=3.0
+transformers==4.46.3
+torch>=2.2
+accelerate>=0.34
+chromadb>=0.5
+umap-learn==0.5.7
+hdbscan==0.8.40
+scikit-learn==1.5.2
+scipy==1.14.1
+pandas>=2.2
+numpy<2.3,>=1.26
+pydantic>=2.7

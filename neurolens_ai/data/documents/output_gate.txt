@@ -1,0 +1,29 @@
+The Output Gate Rule Engine
+
+The Output Gate is the final checkpoint every request passes through in
+NeuroLens AI. It looks at whatever signals were computed upstream --
+PSI (input distribution shift), MMD (embedding-space distribution
+shift), perplexity (output predictability), and a composite quality
+score -- and applies a fixed, explainable set of rules to decide whether
+the output should PASS, be FLAGged for review, or be BLOCKed outright:
+
+    IF PSI > psi_block_threshold          -> BLOCK  (INPUT_DRIFT_ALERT)
+    ELIF PSI > psi_flag_threshold         -> FLAG   (INPUT_DRIFT_ALERT)
+    IF MMD > mmd_block_threshold          -> BLOCK  (DISTRIBUTION_SHIFT_ALERT)
+    ELIF MMD > mmd_flag_threshold         -> FLAG   (DISTRIBUTION_SHIFT_ALERT)
+    IF perplexity > perplexity_block      -> BLOCK  (LOW_PREDICTABILITY_WARNING)
+    ELIF perplexity > perplexity_flag     -> FLAG   (LOW_PREDICTABILITY_WARNING)
+    IF quality_score < quality_block      -> BLOCK
+    ELIF quality_score < quality_flag     -> FLAG
+    OTHERWISE                             -> PASS
+
+Every threshold is configurable (see config.py's OUTPUT_GATE_THRESHOLDS)
+rather than hard-coded folk wisdom, and every rule that fires is recorded
+as a human-readable reason string, so a BLOCK or FLAG decision is always
+explainable rather than a black box.
+
+The composite quality_score itself is a weighted combination of how
+confident the model was in its own tokens, how predictable its output
+was (from perplexity), and how much input/embedding drift was detected
+-- each component only included when the corresponding signal was
+actually computed for that request.

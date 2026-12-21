@@ -1,0 +1,29 @@
+Log Probabilities and Perplexity
+
+When a language model generates text one token at a time, it assigns a
+probability to each token it produces -- essentially "how confident was
+the model that this was the right next word?" A logprob (log
+probability) is simply the natural logarithm of that probability:
+logprob = ln(P). Since probabilities are always between 0 and 1, logprobs
+are always zero or negative: a logprob close to 0 means the model was
+very confident (P close to 1), while a very negative logprob means the
+model was very unsure (P close to 0).
+
+Perplexity summarizes a whole sequence of logprobs into a single number:
+perplexity = exp(-average(logprob)). Lower perplexity means the model
+found the text more predictable overall; higher perplexity means the
+text was, on average, more surprising to the model.
+
+Important limitation: perplexity is a measure of *predictability*, not
+of *correctness* or *factual accuracy*. A model can be extremely
+confident (low perplexity) while still being factually wrong, and it can
+be uncertain (high perplexity) about text that is nonetheless entirely
+true. NeuroLens AI never presents perplexity as a quality or truthfulness
+score by itself -- it is one signal among several fed into the Output
+Gate.
+
+Not every language-model provider exposes real, per-token logprobs.
+NeuroLens AI is honest about this: when a provider doesn't support real
+logprobs, the app clearly labels the perplexity/logprob numbers it shows
+as SIMULATED / DEMO rather than presenting fabricated numbers as if they
+came from a real model.

@@ -1,0 +1,87 @@
+{
+  "neurolens_ai": {
+    "title": "NeuroLens AI",
+    "developer": "Farheen",
+    "icon": "🔬",
+    "accent": "#22d3ee",
+    "description": "Black-box AI debugging and distribution monitoring: detects data drift and output risk with a multi-agent RAG pipeline.",
+    "tags": [
+      "Drift detection",
+      "PSI · MMD",
+      "Multi-agent",
+      "Streamlit"
+    ]
+  },
+  "PROBLEM IMPLEMENTATION (RAG)": {
+    "title": "Problem Implementation (RAG)",
+    "developer": "Atif",
+    "icon": "🧩",
+    "accent": "#f59e0b",
+    "description": "Retrieval-augmented generation problem walkthrough with embeddings, visualisations and LLM answers.",
+    "tags": [
+      "RAG",
+      "Embeddings",
+      "Groq LLM",
+      "Streamlit"
+    ]
+  },
+  "rag-research": {
+    "title": "RAG Research",
+    "developer": "Abuzar",
+    "icon": "📚",
+    "accent": "#34d399",
+    "description": "Hybrid retrieval research over PDF and Word documents combining dense search, BM25 and an LLM.",
+    "tags": [
+      "Hybrid search",
+      "FAISS · BM25",
+      "Documents",
+      "Streamlit"
+    ],
+    "env": {
+      "BACKEND_URL": "http://127.0.0.1:8010"
+    },
+    "services": [
+  {
+    "cwd": ".",
+    "port": 8010,
+    "cmd": "{py} -m uvicorn main:app --port {port}"
+  }
+],
+"cmd": "{py} -m streamlit run app.py --server.port {port} --server.headless true --browser.gatherUsageStats false"
+  },
+  "systematic drift": {
+    "title": "Systematic Drift",
+    "developer": "Shahbaz",
+    "icon": "🌊",
+    "accent": "#a78bfa",
+    "description": "Interactive study of systematic drift in transformer models with an explorable Gradio interface.",
+    "tags": [
+      "Model drift",
+      "Transformers",
+      "Gradio"
+    ],
+    "cmd": "{py} app.py"
+  },
+  "Vector_Search_Crowding_Demo_Qwen": {
+    "title": "Vector Search Crowding",
+    "developer": "Musa",
+    "icon": "🧭",
+    "accent": "#f472b6",
+    "description": "Demonstrates crowding in vector search using Qwen2.5-1.5B, ChromaDB, UMAP projection and HDBSCAN clustering.",
+    "tags": [
+      "Vector search",
+      "Qwen 2.5",
+      "ChromaDB",
+      "UMAP · HDBSCAN"
+    ],
+    "cwd": "frontend",
+    "cmd": "{py} -m streamlit run streamlit_app.py --server.port {port} --server.headless true --browser.gatherUsageStats false",
+    "services": [
+      {
+        "cwd": "../backend",
+        "port": 8000,
+        "cmd": "{py} -m uvicorn main:app --port {port}"
+      }
+    ]
+  }
+}

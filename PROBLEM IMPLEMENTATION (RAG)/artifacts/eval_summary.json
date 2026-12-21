@@ -1,0 +1,159 @@
+{
+  "total_queries": 50,
+  "metrics": [
+    {
+      "Metric": "Recall@1",
+      "Problem (Raw IP)": 0.68,
+      "Solution (L2 Norm IP)": 0.74,
+      "Absolute Change": 0.05999999999999994,
+      "Relative Change": 8.823529411764696
+    },
+    {
+      "Metric": "Recall@3",
+      "Problem (Raw IP)": 0.84,
+      "Solution (L2 Norm IP)": 0.9,
+      "Absolute Change": 0.06000000000000005,
+      "Relative Change": 7.1428571428571495
+    },
+    {
+      "Metric": "Recall@5",
+      "Problem (Raw IP)": 0.86,
+      "Solution (L2 Norm IP)": 0.9,
+      "Absolute Change": 0.040000000000000036,
+      "Relative Change": 4.651162790697678
+    },
+    {
+      "Metric": "Recall@10",
+      "Problem (Raw IP)": 0.9,
+      "Solution (L2 Norm IP)": 0.92,
+      "Absolute Change": 0.020000000000000018,
+      "Relative Change": 2.222222222222224
+    },
+    {
+      "Metric": "MRR",
+      "Problem (Raw IP)": 0.7647079626689964,
+      "Solution (L2 Norm IP)": 0.8226636798088411,
+      "Absolute Change": 0.05795571713984471,
+      "Relative Change": 7.578803931577579
+    }
+  ],
+  "top_improvements": [
+    {
+      "qid": "132",
+      "query": "Aspirin inhibits the production of PGE2.",
+      "gt_cids": [
+        "7975937"
+      ],
+      "raw_rank": 53,
+      "norm_rank": 31,
+      "rank_shift": 22
+    },
+    {
+      "qid": "48",
+      "query": "A total of 1,000 people in the UK are asymptomatic carriers of vCJD infection.",
+      "gt_cids": [
+        "13734012"
+      ],
+      "raw_rank": 40,
+      "norm_rank": 27,
+      "rank_shift": 13
+    },
+    {
+      "qid": "185",
+      "query": "Breast cancer development is determined exclusively by genetic factors.",
+      "gt_cids": [
+        "18340282"
+      ],
+      "raw_rank": 6,
+      "norm_rank": 1,
+      "rank_shift": 5
+    },
+    {
+      "qid": "3",
+      "query": "1,000 genomes project enables mapping of genetic sequence variation consisting of rare variants with larger penetrance effects than common variants.",
+      "gt_cids": [
+        "14717500"
+      ],
+      "raw_rank": 7,
+      "norm_rank": 2,
+      "rank_shift": 5
+    },
+    {
+      "qid": "208",
+      "query": "CHEK2 is not associated with breast cancer.",
+      "gt_cids": [
+        "13519661"
+      ],
+      "raw_rank": 5,
+      "norm_rank": 1,
+      "rank_shift": 4
+    }
+  ],
+  "degraded": [
+    {
+      "qid": "1",
+      "query": "0-dimensional biomaterials show inductive properties.",
+      "gt_cids": [
+        "31715818"
+      ],
+      "raw_rank": 2,
+      "norm_rank": 3,
+      "rank_shift": -1
+    },
+    {
+      "qid": "212",
+      "query": "CR is associated with higher methylation age.",
+      "gt_cids": [
+        "22038539"
+      ],
+      "raw_rank": 1,
+      "norm_rank": 2,
+      "rank_shift": -1
+    }
+  ],
+  "chunk_stats": [
+    {
+      "Chunk Tokens": 15,
+      "Mean Norm": 4.8807053565979,
+      "Std Norm": 0.34207451343536377,
+      "Min Norm": 4.151637554168701,
+      "Max Norm": 5.821408271789551
+    },
+    {
+      "Chunk Tokens": 30,
+      "Mean Norm": 3.8762903213500977,
+      "Std Norm": 0.32279860973358154,
+      "Min Norm": 3.0906519889831543,
+      "Max Norm": 4.554783344268799
+    },
+    {
+      "Chunk Tokens": 60,
+      "Mean Norm": 3.004014492034912,
+      "Std Norm": 0.291534960269928,
+      "Min Norm": 2.421560287475586,
+      "Max Norm": 3.9238524436950684
+    },
+    {
+      "Chunk Tokens": 120,
+      "Mean Norm": 2.514953374862671,
+      "Std Norm": 0.2208721935749054,
+      "Min Norm": 1.9982961416244507,
+      "Max Norm": 3.3923251628875732
+    },
+    {
+      "Chunk Tokens": 240,
+      "Mean Norm": 2.163191795349121,
+      "Std Norm": 0.17351023852825165,
+      "Min Norm": 1.7905420064926147,
+      "Max Norm": 2.6959426403045654
+    }
+  ],
+  "shift_breakdown": {
+    "improved_count": 12,
+    "improved_pct": 24.0,
+    "unchanged_count": 36,
+    "unchanged_pct": 72.0,
+    "degraded_count": 2,
+    "degraded_pct": 4.0
+  }
+}

@@ -1,0 +1,29 @@
+Cosine Similarity vs. Euclidean Distance
+
+Both are ways of comparing two vectors, but they measure different
+things.
+
+Euclidean distance is the straight-line ("as the crow flies") distance
+between two points/vectors: sqrt(sum((a_i - b_i)^2)). It is sensitive to
+the *magnitude* of the vectors -- two vectors that point in the same
+direction but have very different lengths will have a large Euclidean
+distance between them.
+
+Cosine similarity measures the *angle* between two vectors, ignoring
+their magnitude: cosine_similarity(a, b) = (a . b) / (||a|| * ||b||),
+where "a . b" is the dot product and "||a||" is the vector's length
+(its L2 norm). A cosine similarity of 1 means the vectors point in
+exactly the same direction; 0 means they are orthogonal (unrelated);
+-1 means they point in opposite directions.
+
+A useful shortcut: if both vectors are already L2-normalized (length 1),
+their dot product is exactly equal to their cosine similarity, since
+dividing by 1 * 1 changes nothing. NeuroLens AI's embedding service
+normalizes every embedding it produces, so this shortcut applies
+throughout the app.
+
+In NeuroLens AI, cosine similarity is generally preferred for comparing
+text embeddings (because it captures *semantic direction* regardless of
+how long the underlying text was), while Euclidean distance is shown
+alongside it for teaching purposes and because some drift-detection
+techniques specifically rely on distance rather than angle.

@@ -1,0 +1,69 @@
+# Local interpreters and rollback copies at any depth
+.venv/
+.venv_*/
+.venv.*/
+.venv-*/
+venv/
+venv_old/
+env/
+ENV/
+.hub-rollback-*/
+__pypackages__/
+
+# Private configuration. Only sanitized example files belong in Git.
+.env
+.env.*
+*.env
+*.env.*
+.envrc
+.streamlit/secrets.toml
+secrets.toml
+secrets.json
+credentials.json
+*.key
+*.pem
+*.pfx
+*.p12
+*.token
+!.env.example
+!*.env.example
+
+# Machine state and generated output
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.gradio/
+.cache/
+.huggingface/
+.venv-cache/
+.coverage
+*.log
+*.log.*
+*.tmp
+*.bak
+*.swp
+.vscode/
+.idea/
+.claude/
+.DS_Store
+Thumbs.db
+desktop.ini
+/neurolens_ai/neurolens.db
+/neurolens_ai/neurolens.db-*
+
+# Public model downloaded on demand
+/Vector_Search_Crowding_Demo_Qwen/backend/models/
+
+# Offline source datasets, training intermediates and notebooks with saved outputs
+/PROBLEM IMPLEMENTATION (RAG)/Data/
+/PROBLEM IMPLEMENTATION (RAG)/artifacts/norm_vs_length_plot.png
+/PROBLEM IMPLEMENTATION (RAG)/controlled_rag_proof.ipynb
+/rag-research/msmarco_bm25_100k/
+/rag-research/data_set.ipynb
+/rag-research/sample_document.md
+/neurolens_ai/data/support_*_demo*.csv
+/Vector_Search_Crowding_Demo_Qwen/backend/chroma_db/*.sqlite3-*
+# Keep the complete closed Chroma snapshot. Stop writers before packaging.

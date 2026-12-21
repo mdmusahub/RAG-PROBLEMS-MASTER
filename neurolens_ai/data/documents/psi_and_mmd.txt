@@ -1,0 +1,35 @@
+Population Stability Index (PSI) and Maximum Mean Discrepancy (MMD)
+
+PSI measures how much a categorical or binned distribution has shifted
+between two samples -- typically a "reference" sample (what a model was
+trained or tuned on) and a "current" sample (what it is seeing in
+production). The formula is:
+
+    PSI = sum over all bins of (Current% - Reference%) * ln(Current% / Reference%)
+
+Each bin contributes a term that is large when that bin's share of the
+data changed a lot between the two samples, and near zero when it barely
+changed. NeuroLens AI adds a small epsilon floor to both percentages so
+the logarithm and division stay defined even when a bin has zero
+observations in one of the samples.
+
+Common (configurable, not universal) rules of thumb used in this project:
+- PSI < 0.10: low shift
+- 0.10 <= PSI < 0.25: moderate shift
+- PSI >= 0.25: significant shift
+
+MMD (Maximum Mean Discrepancy) is a different kind of test: instead of
+looking at category counts, it compares two samples of *vectors*
+(typically text embeddings) by measuring the distance between their mean
+representations in a high-dimensional kernel space. NeuroLens AI uses an
+RBF (Gaussian) kernel with a bandwidth chosen by the median-heuristic
+(the median pairwise distance across the pooled samples), and an unbiased
+U-statistic estimator that excludes each sample's self-comparisons
+(the diagonal of the kernel matrix). A larger MMD means the two sets of
+embeddings occupy meaningfully different regions of the embedding space.
+
+PSI and MMD answer different questions: PSI tells you whether the mix of
+*categories* has changed; MMD tells you whether the *semantic content* of
+the inputs (via their embeddings) has changed, even if the category labels
+look the same. NeuroLens AI computes both, side by side, on the same
+reference/current pair of samples.

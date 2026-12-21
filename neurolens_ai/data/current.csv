@@ -1,0 +1,201 @@
+query,category,value
+I need to update my account's mobile app settings.,account_management,2.536
+dashboard crashed when I tried to export my data.,tech_support,3.509
+Getting a 500 error when using the Starter API.,tech_support,3.265
+How do I update my payment method for billing portal?,billing,3.052
+"I can't get API to sync, what's wrong?",tech_support,3.437
+The mobile app integration keeps failing with an error.,tech_support,3.573
+Getting a 500 error when using the workspace API.,tech_support,4.407
+"I can't get billing portal to sync, what's wrong?",tech_support,3.648
+"I can't get mobile app to sync, what's wrong?",tech_support,4.256
+How do I update my payment method for Pro?,billing,2.305
+Getting a 500 error when using the Starter API.,tech_support,4.322
+I need to update my account's Enterprise settings.,account_management,2.416
+Getting a 500 error when using the mobile app API.,tech_support,3.116
+Why was I charged twice for Enterprise this month?,billing,2.302
+How do I add a new user to my account?,account_management,2.091
+What features does the billing portal plan include?,product_info,1.073
+Where can I find your documentation?,general_inquiry,1.984
+How do I add a new user to my account?,account_management,2.303
+Do you have a mobile app for Starter?,general_inquiry,1.378
+"I can't get billing portal to sync, what's wrong?",tech_support,3.842
+"I can't get API to sync, what's wrong?",tech_support,3.403
+How do I reset my password?,account_management,2.174
+"I can't get Enterprise to sync, what's wrong?",tech_support,3.356
+How do I update my payment method for dashboard?,billing,3.032
+My invoice for API looks incorrect.,billing,3.684
+Do you have a mobile app for mobile app?,general_inquiry,1.297
+My invoice for Pro looks incorrect.,billing,3.481
+How do I reset my password?,account_management,2.019
+API crashed when I tried to export my data.,tech_support,3.408
+My invoice for Starter looks incorrect.,billing,2.668
+Why was I charged twice for dashboard this month?,billing,2.925
+I need a refund for my Enterprise subscription.,billing,2.799
+workspace crashed when I tried to export my data.,tech_support,3.796
+My invoice for dashboard looks incorrect.,billing,3.09
+billing portal crashed when I tried to export my data.,tech_support,4.028
+The billing portal integration keeps failing with an error.,tech_support,3.632
+"I can't get API to sync, what's wrong?",tech_support,4.11
+Enterprise crashed when I tried to export my data.,tech_support,3.206
+The dashboard integration keeps failing with an error.,tech_support,3.271
+workspace crashed when I tried to export my data.,tech_support,3.6
+Enterprise crashed when I tried to export my data.,tech_support,3.495
+My invoice for API looks incorrect.,billing,2.498
+How do I update my payment method for dashboard?,billing,2.782
+What features does the dashboard plan include?,product_info,1.339
+The Enterprise integration keeps failing with an error.,tech_support,3.747
+My invoice for workspace looks incorrect.,billing,3.395
+I need a refund for my workspace subscription.,billing,2.474
+My invoice for Pro looks incorrect.,billing,2.274
+"I can't get billing portal to sync, what's wrong?",tech_support,3.424
+My invoice for mobile app looks incorrect.,billing,3.0
+Is API compatible with our existing setup?,product_info,2.456
+The API integration keeps failing with an error.,tech_support,3.506
+Why was I charged twice for Pro this month?,billing,2.968
+How do I contact the Enterprise team?,general_inquiry,1.009
+"I can't get API to sync, what's wrong?",tech_support,3.812
+The dashboard integration keeps failing with an error.,tech_support,3.431
+"I can't get Starter to sync, what's wrong?",tech_support,3.007
+What are your support hours?,general_inquiry,1.121
+Can you tell me more about the mobile app product?,product_info,1.813
+Do you have a mobile app for Enterprise?,general_inquiry,1.331
+Getting a 500 error when using the billing portal API.,tech_support,3.784
+How do I contact the Pro team?,general_inquiry,0.827
+billing portal crashed when I tried to export my data.,tech_support,3.637
+Getting a 500 error when using the workspace API.,tech_support,3.621
+Getting a 500 error when using the billing portal API.,tech_support,3.847
+Why was I charged twice for Starter this month?,billing,2.973
+How do I add a new user to my account?,account_management,2.592
+How do I update my payment method for Enterprise?,billing,2.883
+The API integration keeps failing with an error.,tech_support,2.942
+How do I update my payment method for workspace?,billing,3.256
+Why was I charged twice for mobile app this month?,billing,2.37
+I need a refund for my billing portal subscription.,billing,3.163
+What features does the Enterprise plan include?,product_info,0.899
+I need a refund for my Pro subscription.,billing,3.174
+My invoice for Enterprise looks incorrect.,billing,2.211
+Getting a 500 error when using the Pro API.,tech_support,4.132
+mobile app crashed when I tried to export my data.,tech_support,4.079
+Do you have a mobile app for API?,general_inquiry,1.588
+mobile app crashed when I tried to export my data.,tech_support,3.943
+I need to update my account's Pro settings.,account_management,2.314
+My invoice for Pro looks incorrect.,billing,3.164
+My invoice for mobile app looks incorrect.,billing,3.464
+Can you tell me more about the workspace product?,product_info,2.096
+The API integration keeps failing with an error.,tech_support,3.978
+How do I update my payment method for mobile app?,billing,3.09
+Why was I charged twice for Pro this month?,billing,3.189
+What are your support hours?,general_inquiry,1.218
+How do I update my payment method for workspace?,billing,3.483
+How do I reset my password?,account_management,1.805
+Getting a 500 error when using the dashboard API.,tech_support,3.839
+What's the difference between Pro and the standard plan?,product_info,1.838
+Can I change the email on my dashboard account?,account_management,2.116
+How do I reset my password?,account_management,1.676
+How do I contact the mobile app team?,general_inquiry,1.307
+What features does the workspace plan include?,product_info,2.395
+Getting a 500 error when using the workspace API.,tech_support,3.806
+Getting a 500 error when using the dashboard API.,tech_support,3.762
+How do I update my payment method for mobile app?,billing,2.954
+What features does the API plan include?,product_info,1.128
+Is mobile app compatible with our existing setup?,product_info,1.659
+Can I change the email on my Enterprise account?,account_management,1.904
+My invoice for mobile app looks incorrect.,billing,2.887
+"I can't get API to sync, what's wrong?",tech_support,3.946
+How do I contact the Enterprise team?,general_inquiry,1.485
+Do you have a mobile app for billing portal?,general_inquiry,1.319
+My invoice for mobile app looks incorrect.,billing,2.225
+What are your support hours?,general_inquiry,0.982
+How do I reset my password?,account_management,2.221
+My invoice for billing portal looks incorrect.,billing,2.769
+The Enterprise integration keeps failing with an error.,tech_support,3.741
+How do I update my payment method for billing portal?,billing,2.03
+The billing portal integration keeps failing with an error.,tech_support,3.22
+"I can't get mobile app to sync, what's wrong?",tech_support,3.327
+Getting a 500 error when using the Enterprise API.,tech_support,3.411
+Enterprise crashed when I tried to export my data.,tech_support,3.454
+I need to update my account's billing portal settings.,account_management,2.093
+I need a refund for my mobile app subscription.,billing,2.672
+My invoice for Pro looks incorrect.,billing,3.134
+Enterprise crashed when I tried to export my data.,tech_support,3.455
+My invoice for Starter looks incorrect.,billing,3.348
+I need a refund for my mobile app subscription.,billing,2.684
+"I can't get Enterprise to sync, what's wrong?",tech_support,4.243
+How do I update my payment method for mobile app?,billing,3.13
+The workspace integration keeps failing with an error.,tech_support,3.151
+Why was I charged twice for mobile app this month?,billing,2.545
+How do I update my payment method for API?,billing,3.816
+Can I change the email on my Starter account?,account_management,2.783
+What are your support hours?,general_inquiry,1.66
+"I can't get workspace to sync, what's wrong?",tech_support,3.843
+"I can't get billing portal to sync, what's wrong?",tech_support,3.908
+Is API compatible with our existing setup?,product_info,2.039
+Getting a 500 error when using the API API.,tech_support,3.596
+My invoice for billing portal looks incorrect.,billing,3.116
+Getting a 500 error when using the billing portal API.,tech_support,3.551
+Getting a 500 error when using the workspace API.,tech_support,4.421
+"I can't get dashboard to sync, what's wrong?",tech_support,3.545
+What's the difference between mobile app and the standard plan?,product_info,1.325
+The dashboard integration keeps failing with an error.,tech_support,3.637
+Can you tell me more about the dashboard product?,product_info,1.044
+The API integration keeps failing with an error.,tech_support,3.85
+Pro crashed when I tried to export my data.,tech_support,3.354
+How do I update my payment method for Enterprise?,billing,3.105
+Why was I charged twice for mobile app this month?,billing,3.594
+I need a refund for my Starter subscription.,billing,2.578
+What's the difference between Starter and the standard plan?,product_info,1.525
+Why was I charged twice for Pro this month?,billing,2.451
+Can I change the email on my workspace account?,account_management,2.353
+Why was I charged twice for API this month?,billing,3.112
+How do I update my payment method for Enterprise?,billing,3.566
+Why was I charged twice for API this month?,billing,3.457
+workspace crashed when I tried to export my data.,tech_support,4.073
+I need a refund for my Enterprise subscription.,billing,2.904
+My invoice for Enterprise looks incorrect.,billing,3.38
+The workspace integration keeps failing with an error.,tech_support,3.555
+The workspace integration keeps failing with an error.,tech_support,4.004
+What features does the mobile app plan include?,product_info,1.464
+How do I reset my password?,account_management,2.349
+I need a refund for my billing portal subscription.,billing,3.177
+Getting a 500 error when using the Starter API.,tech_support,3.754
+Getting a 500 error when using the Pro API.,tech_support,3.566
+How do I reset my password?,account_management,2.362
+How do I update my payment method for billing portal?,billing,2.671
+Can I change the email on my dashboard account?,account_management,1.666
+dashboard crashed when I tried to export my data.,tech_support,4.245
+Where can I find your documentation?,general_inquiry,1.807
+Getting a 500 error when using the mobile app API.,tech_support,3.278
+Getting a 500 error when using the billing portal API.,tech_support,3.22
+How do I reset my password?,account_management,2.629
+Can you tell me more about the dashboard product?,product_info,1.429
+billing portal crashed when I tried to export my data.,tech_support,3.847
+How do I update my payment method for Starter?,billing,2.762
+Is workspace compatible with our existing setup?,product_info,1.154
+How do I reset my password?,account_management,1.906
+I need a refund for my Pro subscription.,billing,2.541
+Do you have a mobile app for Pro?,general_inquiry,1.506
+My invoice for workspace looks incorrect.,billing,3.109
+The Starter integration keeps failing with an error.,tech_support,3.28
+Why was I charged twice for Starter this month?,billing,2.02
+How do I update my payment method for mobile app?,billing,2.721
+How do I contact the billing portal team?,general_inquiry,1.055
+Why was I charged twice for dashboard this month?,billing,2.998
+How do I add a new user to my account?,account_management,1.483
+Can I change the email on my Enterprise account?,account_management,1.283
+Why was I charged twice for mobile app this month?,billing,3.154
+The dashboard integration keeps failing with an error.,tech_support,4.306
+"I can't get mobile app to sync, what's wrong?",tech_support,3.207
+Why was I charged twice for API this month?,billing,2.977
+My invoice for mobile app looks incorrect.,billing,2.616
+I need a refund for my Enterprise subscription.,billing,3.269
+Getting a 500 error when using the workspace API.,tech_support,3.862
+The Starter integration keeps failing with an error.,tech_support,4.265
+My invoice for Starter looks incorrect.,billing,2.801
+"I can't get Starter to sync, what's wrong?",tech_support,2.898
+What features does the Starter plan include?,product_info,1.861
+I need a refund for my mobile app subscription.,billing,3.162
+Enterprise crashed when I tried to export my data.,tech_support,3.586
+How do I add a new user to my account?,account_management,1.71
+Can you tell me more about the Starter product?,product_info,1.109
+Where can I find your documentation?,general_inquiry,1.344
+Is API compatible with our existing setup?,product_info,1.415

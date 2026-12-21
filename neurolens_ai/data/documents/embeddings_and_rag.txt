@@ -1,0 +1,29 @@
+Embeddings and Retrieval-Augmented Generation (RAG)
+
+An embedding is a list of numbers (a vector) that represents a piece of
+text in a way that captures some of its meaning: texts with similar
+meaning end up with vectors that are close together (by cosine similarity
+or Euclidean distance), while unrelated texts end up far apart.
+NeuroLens AI uses the sentence-transformers/all-MiniLM-L6-v2 model to
+compute embeddings when it is available, and otherwise falls back to a
+deterministic hashing + TF-IDF lexical vectorizer -- a real mathematical
+transform of the text, clearly labeled as a fallback, never a random or
+fabricated vector.
+
+Retrieval-Augmented Generation (RAG) is a pattern for answering questions
+using a knowledge base the language model wasn't necessarily trained on:
+1. Documents are split into smaller chunks of text.
+2. Each chunk is embedded into a vector.
+3. All chunk vectors are stored in a vector database (NeuroLens AI uses
+   FAISS when it's installed, or a NumPy cosine-similarity search as a
+   fallback).
+4. When a user asks a question, the question itself is embedded, and the
+   most similar chunks (by cosine similarity) are retrieved from the
+   vector store.
+5. The retrieved chunks are inserted into a prompt along with the user's
+   question, and a language model generates an answer grounded in that
+   retrieved context.
+
+This whole pipeline -- steps 1 through 5 -- lives in exactly one file in
+NeuroLens AI, langchain/rag.py, by design, so the LangChain-specific
+logic doesn't get scattered across many small files.

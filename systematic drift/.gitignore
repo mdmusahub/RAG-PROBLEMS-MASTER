@@ -1,0 +1,23 @@
+# Python / env
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.gradio/
+
+# Large or regenerated artifacts
+/models/*
+!/models/chat_model_a/
+!/models/chat_model_b/
+*_checkpoints/
+snapshots/
+/demo_data/*
+!/demo_data/bundle.json
+!/demo_data/basis_A.npz
+!/demo_data/basis_B.npz
+!/demo_data/avatar_*.png
+/data_chat/
+_archive/
+
+# OS
+.DS_Store

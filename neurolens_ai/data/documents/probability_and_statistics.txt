@@ -1,0 +1,27 @@
+Probability and Descriptive Statistics in NeuroLens AI
+
+Probability, in this system, is used as the foundation for interpreting
+distributions: a probability is a number between 0 and 1 describing how
+likely a category or outcome is, estimated from observed counts divided
+by the total number of observations. NeuroLens AI never invents a
+probability -- every probability shown in the UI is computed from real
+counted data (see mathematics/probability.py).
+
+Descriptive statistics summarize a numeric column with a handful of
+numbers computed by mathematics/statistics.py:
+- Mean: the sum of all values divided by how many there are.
+- Median: the middle value once the data is sorted.
+- Mode: the most frequently occurring value.
+- Range: the maximum value minus the minimum value.
+- Variance: the average of the squared differences from the mean --
+  it measures how spread out the data is.
+- Standard deviation: the square root of the variance, expressed in the
+  same units as the original data, which makes it easier to interpret
+  than variance.
+
+Worked example: for the values [10, 20, 30], the mean is (10+20+30)/3 = 20,
+the median is 20 (the middle value), and the range is 30 - 10 = 20.
+
+These statistics appear throughout NeuroLens AI's Input Analysis Agent,
+which computes them on the numeric `value` column of every incoming
+sample before checking it for drift.
