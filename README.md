@@ -192,3 +192,5 @@ Check the local `hub/*.log` files. Make sure the required ports—`8080`, `8020`
 ## Sharing and research use
 
 Before publishing the complete research snapshot, verify the redistribution terms for the datasets, derived indexes, custom T5 checkpoints, and contributor-created materials. Some of these permissions were unconfirmed during project preparation.
+
+
